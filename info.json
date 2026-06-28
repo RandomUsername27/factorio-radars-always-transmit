@@ -1,0 +1,11 @@
+
+{
+  "name": "radars-always-transmit",
+  "version": "1.1.0",
+  "title": "Radars Always Transmit",
+  "author": "RandomUsername",
+  "homepage": "none",
+  "description": "Radars always transmit circuit signals when powered, instead of the vanilla behaviour of starting to transmit at 90% and stopping at 10% power",
+  "dependencies": ["base"],
+  "factorio_version": "2.1"
+} 
